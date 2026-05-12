@@ -1,0 +1,37 @@
+model:
+  parler_tts: "parler-tts/parler-tts-mini-v1"
+  whisper: "openai/whisper-large-v3-turbo"
+
+steering:
+  target_layer: 12
+  default_alpha: 0.7
+  normalization: "unit"
+
+audio:
+  sample_rate: 44100
+  codec_sample_rate: 44100
+  hop_length: 512
+  n_codebooks: 9
+
+vectors:
+  directory: "data/vectors"
+  emotions:
+    - neutral
+    - happy
+    - sad
+    - angry
+    - surprise
+
+llm:
+  provider: "gemini"
+  model: "gemini-3.1-pro-preview"
+  temperature: 0.3
+
+extraction:
+  esd_root: "data/esd"
+  max_pairs_per_emotion: 50
+  batch_size: 4
+
+logging:
+  level: "INFO"
+  log_tensor_shapes: true

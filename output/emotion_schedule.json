@@ -1,0 +1,34 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.971,
+    "emotions": {
+      "neutral": 0.7,
+      "happy": 0.3
+    }
+  },
+  {
+    "start": 1.971,
+    "end": 3.954,
+    "emotions": {
+      "happy": 0.8,
+      "surprise": 0.2
+    }
+  },
+  {
+    "start": 3.954,
+    "end": 7.14,
+    "emotions": {
+      "neutral": 0.6,
+      "happy": 0.4
+    }
+  },
+  {
+    "start": 7.14,
+    "end": 8.54,
+    "emotions": {
+      "happy": 0.5,
+      "surprise": 0.5
+    }
+  }
+]

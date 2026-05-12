@@ -1,0 +1,4 @@
+# Placeholder: Extracted emotion steering vectors (.pt files) go here.
+# Run src/core/extractor.py to populate this directory.
+# Expected files:
+#   neutral.pt, happy.pt, sad.pt, angry.pt, surprise.pt
